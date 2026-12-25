@@ -17,6 +17,28 @@
 
 DeckStage is a presentation player designed for the big screen. Open a PPTX or PDF file from USB storage, internal storage, or another device on your local network, then present it comfortably with your TV remote—no laptop connected to the television and no account required.
 
+## Screenshots
+
+![DeckStage screenshot 1](screenshots/screenshot-1.png)
+
+![DeckStage screenshot 2](screenshots/screenshot-2.png)
+
+![DeckStage screenshot 3](screenshots/screenshot-3.png)
+
+![DeckStage screenshot 4](screenshots/screenshot-4.png)
+
+![DeckStage screenshot 5](screenshots/screenshot-5.png)
+
+![DeckStage screenshot 6](screenshots/screenshot-6.png)
+
+![DeckStage screenshot 7](screenshots/screenshot-7.png)
+
+![DeckStage screenshot 8](screenshots/screenshot-8.png)
+
+![DeckStage screenshot 9](screenshots/screenshot-9.png)
+
+![DeckStage screenshot 10](screenshots/screenshot-10.png)
+
 ## Start here
 
 | You want to… | Do this |
@@ -135,3 +157,14 @@ DeckStage is developed by **Dr. Adham Elsharkawy**.
 ## License
 
 DeckStage is proprietary software. Copyright © Dr. Adham Elsharkawy. All rights reserved, except where third-party notices state otherwise.
+
+
+
+
+
+
+
+
+
+
+
