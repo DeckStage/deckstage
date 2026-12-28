@@ -19,25 +19,25 @@ DeckStage is a presentation player designed for the big screen. Open a PPTX or P
 
 ## Screenshots
 
-![DeckStage screenshot 1](screenshots/screenshot-1.png)
+![DeckStage library with five sample covers and a preview of slide 5 in Wild Horizons](screenshots/screenshot-1.png)
 
-![DeckStage screenshot 2](screenshots/screenshot-2.png)
+![Welcome screen with folder, USB storage and Wi-Fi sources](screenshots/screenshot-2.png)
 
-![DeckStage screenshot 3](screenshots/screenshot-3.png)
+![Main menu with presentation sources, library controls and settings](screenshots/screenshot-3.png)
 
-![DeckStage screenshot 4](screenshots/screenshot-4.png)
+![Four steps to connect USB storage on a TV](screenshots/screenshot-4.png)
 
-![DeckStage screenshot 5](screenshots/screenshot-5.png)
+![Receive from Phone or Computer with a demo QR code and placeholder connection details](screenshots/screenshot-5.png)
 
-![DeckStage screenshot 6](screenshots/screenshot-6.png)
+![All Slides overview with slide 5 selected in a 15-slide presentation](screenshots/screenshot-6.png)
 
-![DeckStage screenshot 7](screenshots/screenshot-7.png)
+![PowerPoint Presenter Tools with Auto, Step and Off animation modes](screenshots/screenshot-7.png)
 
-![DeckStage screenshot 8](screenshots/screenshot-8.png)
+![PDF Presenter Tools with Fit Page, Fit Width and Column Zoom](screenshots/screenshot-8.png)
 
-![DeckStage screenshot 9](screenshots/screenshot-9.png)
+![Animation Mode settings for PowerPoint presentations](screenshots/screenshot-9.png)
 
-![DeckStage screenshot 10](screenshots/screenshot-10.png)
+![Help topics and instructions for adding presentations](screenshots/screenshot-10.png)
 
 ## Start here
 
